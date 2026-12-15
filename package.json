@@ -1,0 +1,26 @@
+{
+  "name": "goober-web",
+  "private": true,
+  "type": "module",
+  "description": "The Goober website and manual",
+  "packageManager": "pnpm@10.19.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vitepress dev site --port 5190",
+    "build": "vitepress build site",
+    "preview": "vitepress preview site --port 5190",
+    "shots": "node capture/shots.mjs",
+    "social": "node capture/social.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/figtree": "5.3.1",
+    "@fontsource-variable/jetbrains-mono": "5.3.1",
+    "axe-core": "^4.14.1",
+    "playwright-core": "1.66.0",
+    "vitepress": "1.6.4",
+    "vue": "^3.5.0"
+  }
+}

@@ -1,0 +1,68 @@
+/* Goober's own palettes. Each one sets these names; everything else reads them. */
+:root,
+[data-look="charcoal"] {
+  --ground: #101011; --panel: #1a1a1c; --raised: #2c2c30; --edge: #303035; --well: #121213;
+  --ink: #f0f0f2; --soft: #a6a6ae; --track: #8fb8f6; --branch: #7d7d88; --wait: #ffc65c;
+}
+[data-look="midnight"] { --ground: #0b1020; --panel: #131a2e; --raised: #24325a; --edge: #2c3c68; --well: #0e1426; --ink: #e8ecf8; --soft: #9eabca; --track: #7fb2ff; --branch: #7080a8; }
+[data-look="spruce"] { --ground: #1b2729; --panel: #223134; --raised: #35474b; --edge: #3f5459; --well: #1e2b2e; --ink: #e9efed; --soft: #b4c3c3; --track: #86cbdc; --branch: #7f9496; }
+[data-look="plum"] { --ground: #17111c; --panel: #221a2a; --raised: #3a2b47; --edge: #443452; --well: #1b1421; --ink: #f2ecf5; --soft: #b9a9c5; --track: #c6a8f7; --branch: #8d7a9c; --wait: #ffcb6b; }
+[data-look="paper"] { --ground: #e9ebef; --panel: #fbfbfc; --raised: #dfe4ec; --edge: #cfd5de; --well: #f1f3f6; --ink: #1b1d22; --soft: #525864; --track: #2a63c4; --branch: #7b8494; --wait: #a85800; }
+
+:root {
+  --vp-font-family-base: "Figtree Variable", system-ui, sans-serif;
+  --vp-font-family-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+  --vp-layout-max-width: 1340px;
+}
+:root,
+.dark {
+  --vp-c-bg: var(--ground); --vp-c-bg-alt: var(--well); --vp-c-bg-elv: var(--panel); --vp-c-bg-soft: var(--panel);
+  --vp-c-text-1: var(--ink); --vp-c-text-2: var(--soft); --vp-c-text-3: var(--soft);
+  --vp-c-divider: var(--edge); --vp-c-gutter: var(--edge); --vp-c-border: var(--edge);
+  --vp-c-brand-1: var(--track); --vp-c-brand-2: var(--track); --vp-c-brand-3: var(--track); --vp-c-brand-soft: color-mix(in srgb, var(--track) 16%, transparent);
+  --vp-c-default-soft: color-mix(in srgb, var(--ink) 9%, transparent);
+  --vp-c-tip-1: var(--track); --vp-c-tip-soft: color-mix(in srgb, var(--track) 16%, transparent);
+  --vp-sidebar-bg-color: var(--well); --vp-nav-bg-color: var(--ground); --vp-nav-screen-bg-color: var(--ground); --vp-local-nav-bg-color: var(--ground);
+  --vp-custom-block-tip-bg: var(--panel); --vp-custom-block-tip-border: var(--edge); --vp-custom-block-tip-text: var(--ink);
+  --vp-custom-block-info-bg: var(--panel); --vp-custom-block-info-border: var(--edge);
+  --vp-custom-block-details-bg: var(--panel);
+  --vp-custom-block-warning-bg: var(--panel); --vp-custom-block-warning-border: var(--soft); --vp-custom-block-warning-text: var(--ink);
+  --vp-button-brand-bg: var(--ink); --vp-button-brand-text: var(--ground); --vp-button-brand-hover-bg: var(--ink); --vp-button-brand-hover-text: var(--ground);
+  --vp-code-color: var(--ink); --vp-code-bg: color-mix(in srgb, var(--ink) 9%, transparent);
+  --vp-code-tab-text-color: #a6a6ae; --vp-code-tab-hover-text-color: #f0f0f2; --vp-code-tab-active-text-color: #f0f0f2; --vp-code-tab-bg: #1a1a1c; --vp-code-tab-divider: #303035; --vp-code-lang-color: #a6a6ae; --vp-code-tab-active-bar-color: #8fb8f6; --vp-code-block-color: #d3d3d8;
+  /* code keeps a dark background in every palette, because its colours are made for one */
+  --vp-code-block-bg: #0c0c0d; --vp-code-copy-code-bg: #1a1a1c; --vp-code-copy-code-hover-bg: #2c2c30; --vp-code-copy-code-border-color: #303035; --vp-code-copy-code-hover-border-color: #303035;
+}
+html { scroll-behavior: smooth; }
+body { transition: background-color 200ms ease, color 200ms ease; }
+:focus-visible { outline: 2px solid var(--track); outline-offset: 2px; border-radius: 4px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } body { transition: none; } }
+
+/* docs */
+.vp-doc h1 { font-weight: 650; letter-spacing: -0.015em; text-wrap: balance; }
+.vp-doc h2 { border-top: 0; padding-top: 12px; font-weight: 600; letter-spacing: -0.01em; }
+.vp-doc h3 { font-weight: 600; }
+.vp-doc p, .vp-doc li { text-wrap: pretty; }
+.vp-doc kbd {
+  display: inline-block; min-width: 24px; padding: 1px 6px 2px; border: 1px solid var(--branch); border-bottom-width: 3px; border-radius: 6px;
+  background: var(--panel); color: var(--ink); font: 500 13px/1.5 var(--vp-font-family-mono); text-align: center;
+}
+/* a picture's numbered list wears the same white badges as the picture */
+.callouts { margin: 18px 0 28px; }
+.callouts ol { list-style: none; counter-reset: badge; padding: 0; margin: 0; display: grid; gap: 11px; }
+.callouts li { counter-increment: badge; position: relative; margin: 0; padding-left: 40px; min-height: 28px; }
+.callouts li + li { margin: 0; }
+.callouts li::before {
+  content: counter(badge); position: absolute; left: 0; top: 0; width: 26px; height: 26px; border-radius: 50%;
+  background: var(--ink); color: var(--ground); font: 700 14px/26px var(--vp-font-family-base); text-align: center;
+}
+
+/* how the parts of a pixel scene travel, as in the app */
+@keyframes play { to { transform: translateY(-100%); } }
+@keyframes train { from { transform: translateX(53.3333%); } to { transform: translateX(-80%); } }
+@keyframes boat { from { transform: translateX(-41.6667%); } to { transform: translateX(78.3333%); } }
+@keyframes birds { from { transform: translateX(-25%); } to { transform: translateX(100%); } }
+@keyframes clouds { to { transform: translateX(-200%); } }
+
+.vp-doc .custom-block a { color: var(--track); text-decoration: underline; text-underline-offset: 3px; }
+.vp-doc .custom-block a:hover { color: var(--ink); }

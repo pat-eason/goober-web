@@ -1,0 +1,110 @@
+{
+ "mission-control": [
+  1440,
+  1000
+ ],
+ "build": [
+  1440,
+  920
+ ],
+ "review": [
+  1440,
+  960
+ ],
+ "assistant": [
+  462,
+  726
+ ],
+ "setup-limits": [
+  1440,
+  820
+ ],
+ "setup-project": [
+  1440,
+  860
+ ],
+ "new-session": [
+  1440,
+  920
+ ],
+ "window": [
+  1440,
+  1000
+ ],
+ "waiting": [
+  1135,
+  262
+ ],
+ "session": [
+  1440,
+  980
+ ],
+ "thread": [
+  398,
+  916
+ ],
+ "thread-merge": [
+  398,
+  942
+ ],
+ "thread-back": [
+  756,
+  904
+ ],
+ "handoff": [
+  1440,
+  920
+ ],
+ "files": [
+  1440,
+  960
+ ],
+ "new-project": [
+  1440,
+  900
+ ],
+ "trash": [
+  600,
+  513
+ ],
+ "agents": [
+  1440,
+  920
+ ],
+ "search": [
+  1098,
+  769
+ ],
+ "search-setting": [
+  1098,
+  769
+ ],
+ "assistant-card": [
+  500,
+  751
+ ],
+ "assistant-settings": [
+  796,
+  1071
+ ],
+ "appearance": [
+  796,
+  1333
+ ],
+ "keys": [
+  796,
+  397
+ ],
+ "connect": [
+  796,
+  1001
+ ],
+ "channel": [
+  796,
+  931
+ ],
+ "talk": [
+  1440,
+  980
+ ]
+}
