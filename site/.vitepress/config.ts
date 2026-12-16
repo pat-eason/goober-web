@@ -73,6 +73,7 @@ export default defineConfig({
           items: [
             { text: "Agents", link: "/docs/using/agents" },
             { text: "Sessions and threads", link: "/docs/using/sessions" },
+            { text: "Tasks", link: "/docs/using/tasks" },
             { text: "Hand over and build", link: "/docs/using/build" },
             { text: "Mission Control", link: "/docs/using/mission-control" },
             { text: "Files and comments", link: "/docs/using/files" },
