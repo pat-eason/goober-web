@@ -16,7 +16,7 @@ onMounted(() => {
   scene.value = `coast-${h < 5 || h >= 21 ? "night" : h < 12 ? "morning" : h < 17 ? "afternoon" : "evening"}`;
 });
 const questions = [
-  ["Can I use it now?", "Not yet. It's early: the groundwork is being tested now, and the app comes next. Watch the repository on GitHub and you'll see the first build land."],
+  ["Can I use it now?", "Not yet. It's early: the groundwork is tested, and planning with agents is being built now. Watch the repository on GitHub and you'll see the first build land."],
   ["Is it free?", "Yes, and open source under the Apache 2.0 licence. You pay your model provider for what chat agents use, and Goober asks you to choose spending limits before it sends anything."],
   ["What do I need?", "A Mac with Apple silicon. An API key from Anthropic, OpenAI or Fireworks for chat agents. Claude Code, with your own sign-in, for building."],
   ["Does my code leave my Mac?", "Goober has no server and sends no usage data. What you write in a chat, and what an agent reads to answer it, goes to the model provider you picked. Claude Code works the way it always does."],
@@ -55,8 +55,8 @@ const questions = [
 
       <section>
         <h2>Hand over a plan, not a transcript</h2>
-        <p class="lead">When the plan is ready, Goober writes up what was decided, what's still open and what done looks like. You read it and edit it, then it goes to your own Claude Code in a real terminal. You can step in whenever you like.</p>
-        <Shot name="build" alt="Claude Code running in a terminal next to the handoff it was given, asking to run a database migration" />
+        <p class="lead">While you plan, agents suggest the tasks it all comes down to, and you pick the ones that count. Before a build you check that list, then see word for word what your own Claude Code will get. It works in a real terminal, and you can step in whenever you like.</p>
+        <Shot name="build" alt="Claude Code running in a terminal next to the eight tasks it was asked for, asking to run a database migration" />
       </section>
 
       <section>

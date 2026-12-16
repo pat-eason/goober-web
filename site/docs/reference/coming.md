@@ -11,10 +11,10 @@ Goober isn't out yet. This page says honestly where it is. There are no dates, b
 
 | Step | You'll be able to | Now |
 | --- | --- | --- |
-| **1. Prove the parts** | Nothing yet. This checks that the engine and the app are fast enough. | **In progress** |
-| **2. Talk** | Make agents, start projects, and plan together, with search and settings | Planned |
+| **1. Know the stack** | Nothing yet. This checked that the engine and the app are fast enough to build on. | Done |
+| **2. Talk** | Make agents, start projects, and plan together, with search and settings | **In progress** |
 | **3. Branch** | Take side questions into threads and bring them back | Planned |
-| **4. Hand over and watch** | Give a plan to Claude Code and follow it in Mission Control | Planned |
+| **4. Hand over and watch** | Collect [tasks](/docs/using/tasks) while you plan, confirm them, give them to Claude Code, and follow it in Mission Control | Planned |
 | **5. Review** | Read the changes and comment on them | Planned |
 | **6. Ask** | Use the assistant, and connect your own tools | Planned |
 
@@ -25,7 +25,7 @@ Each step ends with something that runs.
 - **Reports** on what you've used and spent over time.
 - **More coding tools** alongside Claude Code: Codex, opencode and pi.
 - **Linear and GitHub**, so issues and pull requests are part of a project.
-- **Blueprints**, your own repeatable steps from idea to finished work.
+- **Blueprints**, your own repeatable steps from idea to finished work, starting from the same tasks.
 - **A browser beside the terminal**, and tabs you can arrange.
 - **Your phone**, for notifications and quick answers.
 - **Signed builds and automatic updates.**
