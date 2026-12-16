@@ -6,7 +6,7 @@ description: Where Goober keeps its files, your projects and your keys.
 
 | What | Where |
 | --- | --- |
-| Sessions, settings, costs and search | `~/Library/Application Support/Goober` |
+| Sessions, tasks, settings, costs and search | `~/Library/Application Support/Goober` |
 | Project copies | `~/Goober/workspaces`, unless you change it |
 | API keys | Your Mac's Keychain |
 | Workspaces you've removed | Your Mac's Trash |

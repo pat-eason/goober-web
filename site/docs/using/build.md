@@ -1,31 +1,41 @@
 ---
-description: Turn a plan into a handoff, start Claude Code, and step in when you need to.
+description: Confirm the tasks, check the handoff, start Claude Code, and step in when you need to.
 ---
 
 # Hand over and build
 
-When a plan is ready, Goober writes it up and gives it to Claude Code. The building happens in a real terminal in the project's workspace.
+When a plan is ready, you check the tasks, check the handoff, and start Claude Code. The building happens in a real terminal in the project's workspace.
 
 ## Hand it over
 
-1. In a session or a thread, click **Review the handoff**.
-2. Read it. It lists what was **decided**, what's **still open**, and when it's **done**.
-3. Edit it. Anything missing here is something Claude Code won't know.
-4. Start the build.
+1. In the session, click **Review the tasks**.
+2. Read them and click **Confirm**. [Tasks](/docs/using/tasks#review-the-tasks-before-a-build) explains that page.
+3. Check the handoff. It's word for word what Claude Code will get.
+4. Click **Start the build**.
 
-::: tip A good handoff
-"Done when a returning customer can pay without typing a card number" is something Claude Code can check. "Improve checkout" isn't.
-:::
+<Shot name="handoff" alt="The Check the handoff page, with the background, the confirmed tasks, what starts and where, and the Start the build button numbered" />
+
+<div class="callouts">
+
+1. **Background.** What was **decided** and what's **still open**, drafted by an agent. Click **Edit** to fix it. Anything missing from this page is something Claude Code won't know.
+2. **The tasks you confirmed.** To change one, click **Review again**.
+3. **What starts**: the tool, the folder and the branch.
+4. **What could stop it.** If anything changes before the build starts, Goober starts nothing and shows you the new handoff. Hidden characters are marked, and you can take them out.
+5. **Start the build.** Your confirmation holds for 30 minutes. After that, you confirm again.
+
+</div>
+
+You can also [start without tasks](/docs/using/tasks#if-the-list-is-empty). Goober records that you did.
 
 ## Watch, or don't
 
-<Shot name="handoff" alt="The Build side of a session, with three numbered areas" />
+<Shot name="building" alt="The Build side of a session, with Claude Code's terminal, its question, and the tasks it was asked for numbered" />
 
 <div class="callouts">
 
 1. **Claude Code's terminal.** It's the real thing, so everything you know about Claude Code works here. **Shell** is an ordinary terminal in the same folder.
 2. **A permission question.** Answer it here, in the terminal. Goober never answers for you, and neither does the assistant.
-3. **What it was given.**
+3. **What it was asked for.** **Tasks** lists them, and you [mark them done](/docs/using/tasks#while-it-builds) yourself. **Handoff** has the background.
 
 </div>
 
@@ -35,7 +45,7 @@ When a plan is ready, Goober writes it up and gives it to Claude Code. The build
 | --- | --- |
 | **Working** | It's busy. Nothing for you to do. |
 | **Needs you** | It asked a question or wants permission. |
-| **Done** | It finished its turn. Have a look. |
+| **Done** | It finished its turn. Have a look. This is about the turn, not about your tasks. |
 | **Parked** | You put it away. Its place is kept. |
 
 ## Park a session

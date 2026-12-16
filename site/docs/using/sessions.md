@@ -15,6 +15,7 @@ Click **New session**, pick a project and who joins, and write your first messag
 - Type `@` and a name to ask one agent.
 - Press **Stop** to cut an answer short. What it wrote so far stays.
 - Send another message while an agent is writing and it waits its turn.
+- When something is settled, an agent may suggest tasks under its message. You choose which ones to add. See [Tasks](/docs/using/tasks).
 - Add or remove agents at the top. A new agent reads everything so far. If it uses a different provider, Goober reminds you that the conversation will go there too.
 
 ## Branch a thread
@@ -25,7 +26,7 @@ Click **New session**, pick a project and who joins, and write your first messag
 
 ## Use the map
 
-<Shot name="thread" alt="The thread panel with six numbered areas" />
+<Shot name="thread" alt="The thread panel with seven numbered areas" />
 
 <div class="callouts">
 
@@ -35,6 +36,7 @@ Click **New session**, pick a project and who joins, and write your first messag
 4. **Bring it back.**
 5. **Park it.**
 6. **Let it go.**
+7. **What letting go does to its tasks.** They stay out of builds until you keep or drop them.
 
 </div>
 
@@ -42,7 +44,7 @@ Click **New session**, pick a project and who joins, and write your first messag
 
 1. Click **Bring it back**.
 2. Choose **Recap**, **Everything** or **New session**. See [Four ways to finish](/docs/ideas/threads#four-ways-to-finish).
-3. Read the recap and fix anything that's off.
+3. Read the recap and fix anything that's off. The panel also says what happens to the thread's tasks.
 4. Click the button to send it.
 
 Nothing goes back until that last click.
@@ -50,5 +52,7 @@ Nothing goes back until that last click.
 ## Delete something you said
 
 Every message and session has a delete option in its menu. It removes the text from Goober, including search and Goober's own backup.
+
+Suggestions you never added go with it. Tasks you did add stay on the list, and so do handoffs that used them. Goober tells you which.
 
 It can't reach a Time Machine backup, or text that was already sent to a model provider.

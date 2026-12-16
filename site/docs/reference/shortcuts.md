@@ -20,6 +20,21 @@ description: Every key that does something in Goober, and how to change the assi
 | <kbd>Tab</kbd> | Narrow to the next kind |
 | <kbd>Esc</kbd> | Close |
 
+## In a project's tasks
+
+| Keys | Does |
+| --- | --- |
+| <kbd>↵</kbd> | Add the task you've typed |
+| <kbd>⌘</kbd> <kbd>↵</kbd> | Add it and open it |
+| <kbd>⌥</kbd> <kbd>↑</kbd> | Move the selected task up |
+| <kbd>⌥</kbd> <kbd>↓</kbd> | Move the selected task down |
+
+## Reviewing tasks before a build
+
+| Keys | Does |
+| --- | --- |
+| <kbd>Space</kbd> | Go to the next task you haven't seen |
+
 ## On the tour
 
 | Keys | Does |

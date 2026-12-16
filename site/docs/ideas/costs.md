@@ -28,6 +28,12 @@ You choose both during [first run](/docs/start/first-run), and can change or tur
 
 If Goober doesn't know a model's price, it says so instead of guessing. While a limit is on, add the price in Settings before you use that model.
 
+## What tasks cost
+
+- **Suggestions** make an agent's message a little longer. You pay for the extra words when they're written, and again each time agents read the conversation.
+- **Check the list against the conversation** is one more call. You see the price before you click, and it counts toward your limits.
+- **Switching suggestions off or on** for a project makes agents read each of its open sessions in full once, the next time you write there. Choose early, while sessions are short.
+
 ## Spending less
 
 - **Branch.** A side question in a [thread](/docs/ideas/threads) doesn't get read again by everyone in the main conversation.

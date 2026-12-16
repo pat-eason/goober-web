@@ -35,4 +35,4 @@ Two agents with different priorities are more useful than two that agree. Try on
 
 ## What agents can't do
 
-Chat agents talk. They can't open files, run commands or browse the web. If one needs to see some code, paste it, or send it a [comment from Files](/docs/using/files). Only Claude Code, in its terminal, changes your project.
+Chat agents talk. They can suggest [tasks](/docs/using/tasks), but only you can add one. They can't open files, run commands or browse the web. If one needs to see some code, paste it, or send it a [comment from Files](/docs/using/files). Only Claude Code, in its terminal, changes your project.

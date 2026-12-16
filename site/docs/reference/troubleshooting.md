@@ -31,6 +31,14 @@ While a spending limit is on, Goober needs a price to keep to it. Add the model'
 
 Open its terminal. The question is there, and it might be above what you can see, so scroll up.
 
+## I can't confirm the tasks
+
+**Confirm** works once every task has been on your screen to its last line. Press <kbd>Space</kbd> to go to the next one you haven't seen. The list on the right shows what's left.
+
+## A build says "Not started"
+
+Claude Code closed before it began, so it wasn't asked for anything. Your tasks are back on the list. Check that Claude Code runs in your usual terminal, then click **Review the tasks** and confirm again. The ones you've seen still count.
+
 ## I don't get notifications
 
 1. Open **Settings › Notifications** and click **Send a test**.

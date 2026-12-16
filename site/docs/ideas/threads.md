@@ -29,6 +29,8 @@ A thread can branch too. The map at the top of the panel draws the session like 
 | **New session** | It turned into its own thing | Nothing. A new session starts from the recap |
 | **Let it go** | It didn't lead anywhere | Nothing |
 
+Any [tasks](/docs/using/tasks#when-a-thread-ends) you added from the thread stay on the project's list. If you let the thread go, builds leave them out until you keep or drop each one, and suggestions you hadn't answered are dropped.
+
 You can also **park** a thread. Parked threads wait in Mission Control until you pick them up.
 
 <Shot name="thread-back" alt="A thread's recap in the main conversation, labelled with the thread's name" caption="What comes back says which thread it was and where it branched, so agents know what they're reading." />

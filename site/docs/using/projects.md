@@ -33,7 +33,21 @@ The project is still there. Open it to read the end of the log, then run setup a
 
 ## Change a project
 
-Click the gear on the project's page. You can rename it, move it to another channel, pick a colour and icon, and change its setup. Renaming doesn't change the branch or the folder.
+Click the gear on the project's page.
+
+<Shot name="project-settings" alt="A project's settings, from its name down to moving its workspace to the Trash, with seven numbered areas" />
+
+<div class="callouts">
+
+1. **Name and channel.** Renaming doesn't change the branch or the folder.
+2. **Colour and icon.**
+3. **Coding tool for new builds.** Version one builds with Claude Code.
+4. **Workspace setup**, shared by every project from the same repository.
+5. **Agents** who join only this project, on top of the channel's.
+6. **Let agents suggest [tasks](/docs/using/tasks).** On unless you turn it off. The switch says [what changing it costs](/docs/ideas/costs#what-tasks-cost).
+7. **Move to the Trash** puts the workspace away.
+
+</div>
 
 ## Move a workspace to the Trash
 

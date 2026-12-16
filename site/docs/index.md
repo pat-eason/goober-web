@@ -4,7 +4,7 @@ description: What Goober does, who it's for, and where to start in these docs.
 
 # What Goober is
 
-Goober is a Mac app for working with AI agents. You talk an idea through with one or more of them, branch off whenever a side question comes up, and hand the finished plan to Claude Code to build. Then you check the result, all in one window.
+Goober is a Mac app for working with AI agents. You talk an idea through with one or more of them, branch off whenever a side question comes up, and end up with a list of tasks to hand to Claude Code. Then you check the result, all in one window.
 
 It's free and open source, and it runs on your Mac. There's no account to make.
 
@@ -26,7 +26,8 @@ It's free and open source, and it runs on your Mac. There's no account to make.
 | **Thread** | A side conversation that branches from a message and can come back |
 | **Agent** | An AI you've given a name, a model and a personality |
 | **Workspace** | A project's own copy of the code, on its own git branch |
-| **Handoff** | The write-up Claude Code gets before it starts building |
+| **Task** | One thing you want built. Agents suggest them, you decide |
+| **Handoff** | What Claude Code gets before it starts: some background, and the tasks you confirmed |
 
 ::: tip Reading the pictures
 White numbers on a picture match the numbered list under it. Click any picture to see it full size.

@@ -22,6 +22,8 @@ A channel has no folder of its own.
 
 A project owns one folder. If it comes from a git repository, that folder is a separate copy on its own branch. See [Workspaces](/docs/ideas/workspaces).
 
+It also keeps one list of [tasks](/docs/using/tasks). Every session in the project adds to it.
+
 Make a new project for each piece of work you'd give its own branch. Having several from the same repository is normal.
 
 ## Sessions

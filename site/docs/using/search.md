@@ -41,4 +41,4 @@ When a setting is selected, the preview is the real control.
 
 ## What it doesn't search
 
-Search reads an index on your Mac and never the internet. It leaves out API keys, what's in your terminals, and the text inside your project's files. It knows those files by name only.
+Search reads an index on your Mac and never the internet. It leaves out API keys, what's in your terminals, [tasks](/docs/using/tasks), and the text inside your project's files. It knows those files by name only.

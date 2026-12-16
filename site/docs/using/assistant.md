@@ -40,7 +40,7 @@ Typing "yes" isn't the same as clicking. Only the button on the card counts. You
 
 ## What it can't do
 
-It can't see your API keys, change your spending limits, delete anything, answer Claude Code's permission questions, or start a build. Ask for one of those and it shows you where to do it yourself.
+It can't see your API keys, change your spending limits, delete anything, answer Claude Code's permission questions, or start a build. It can read your [tasks](/docs/using/tasks), but it can't add, change or confirm one. Ask for one of those and it shows you where to do it yourself.
 
 ## Make it yours
 

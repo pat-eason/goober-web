@@ -27,12 +27,12 @@ This is Mission Control. The strip, the sidebar and the top bar stay put whereve
 
 <div class="callouts">
 
-1. **Who's here**, how much they've read, and what the session has cost.
+1. **Who's here**, how many tasks the project has, how much agents have read, and what the session has cost. Click the tasks to open the list.
 2. **A message.** The blue line on the left is the main conversation.
 3. **A thread that came back**, with its recap. Click it to read the whole thing.
 4. **A thread that's still open.** Click it to go there.
 5. **Start a thread** from the latest message.
-6. **Review the handoff**, when the plan is ready to build.
+6. **Review the tasks**, when the plan is ready to build.
 
 </div>
 
@@ -41,5 +41,9 @@ This is Mission Control. The strip, the sidebar and the top bar stay put whereve
 The three buttons at the top of a session switch between its sides:
 
 - **Plan** is the conversation.
-- **Build** is the terminal, with the handoff beside it.
+- **Build** is the terminal, with the tasks it was asked for and the handoff beside it.
 - **Files** is the code and what changed.
+
+## A project's page
+
+Click a project's name in the sidebar. **Sessions** lists its conversations, and **Tasks** lists what you want built. See [Tasks](/docs/using/tasks).

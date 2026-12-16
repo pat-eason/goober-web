@@ -57,6 +57,8 @@ Goober accepts a new tool for 10 minutes after you copy the command. If you miss
 - **Look things up** is where every tool starts. It can search and read the projects you picked.
 - **Also ask for changes** lets it ask to start a session, rename something, or change a setting. A card appears in Goober and waits for your click. You can't approve it from the other tool.
 
+It can see the titles of your [tasks](/docs/using/tasks) in the projects you picked, including ones you haven't confirmed for a build. It can't add, change or confirm them.
+
 No connected tool can create projects, see API keys, change spending limits or delete anything.
 
 ## Before you share everything
