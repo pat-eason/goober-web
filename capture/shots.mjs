@@ -72,10 +72,10 @@ for (const shot of shots) {
     const b = await union(page, shot.clip);
     const pad = shot.clipPad ?? 24;
     const x = Math.max(0, b.x - pad), y = Math.max(0, b.y - (shot.clipTop ?? pad));
-    clip = { x, y, width: Math.min(width, b.x + b.width + pad) - x, height: Math.min(shot.height ?? 920, b.y + b.height + pad) - y };
+    clip = { x, y, width: Math.min(width, b.x + b.width + pad) - x, height: Math.min(shot.height ?? 920, b.y + b.height + (shot.clipBottom ?? pad)) - y };
   }
   const cdp = await page.context().newCDPSession(page);
-  const { data } = await cdp.send("Page.captureScreenshot", { format: "webp", quality: 86, clip: { ...clip, scale: 1 } });
+  const { data } = await cdp.send("Page.captureScreenshot", { format: "webp", quality: 86, clip: { ...clip, scale: shot.scale ?? 1 } });
   await writeFile(new URL(`${shot.name}.webp`, out), Buffer.from(data, "base64"));
   sizes[shot.name] = [Math.round(clip.width), Math.round(clip.height)];
   console.log(shot.name.padEnd(24), `${Math.round(clip.width)} x ${Math.round(clip.height)}`, `${Math.round(data.length * 0.75 / 1024)} KB`);

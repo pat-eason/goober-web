@@ -49,6 +49,8 @@ pnpm social                                         # the picture for shared lin
 
 `GOOBER_SCREENS` is a folder with Goober's screens as HTML. The script takes out anything planned for a later version. Once the app can be installed, point it at the app.
 
+Small crops look soft on a sharp screen, so give them `scale: 2` in the list.
+
 Use a picture with `<Shot name="thread" alt="What it shows" />`, then list its numbers right underneath:
 
 ```md
